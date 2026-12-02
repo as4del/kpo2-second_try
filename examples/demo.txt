@@ -1,0 +1,22 @@
+student;s1;Иван Иванов
+student;s2;Анна Петрова
+criterion;hw;Домашнее задание;10;2
+criterion;exam;Экзамен;20;3
+students
+criteria
+grade;s1;hw;5;Первая попытка
+grade;s1;exam;20
+grade;s2;hw;10
+grade;s2;exam;16
+grade;s1;hw;12;Эта оценка должна быть отклонена
+grade;s1;unknown;5
+grades;s1
+total;s1
+total;s2
+grade;s1;hw;8;Исправление
+total;s1
+cancel;s1;hw
+total;s1
+grade;s1;hw;8
+export;data/results.csv
+exit
